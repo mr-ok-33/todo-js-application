@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(144, 199, 199);
+}
+
+#container {
+  border: 1px solid black;
+  min-height: auto;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  /* background-color: red; */
+}
+
+#input{
+  margin: 10px;
+  width: 350px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* background-color: rgb(23, 117, 199); */
+}
+.input1{
+  margin: 10px;
+  width: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: rgb(253, 234, 234); */
+}
+.container1{
+  margin: 10px;
+  width: 350px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* flex-direction: column; */
+}
+.display {
+  height: 27px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  width: 250px;
+  min-width: 200px;
+  padding: 0px 9px;
+  font-size: 15px;
+}
+.input1{
+  display: flex;
+}
+button {
+  background-color: rgb(77, 168, 68);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+} 
+.display1{
+  height: 27px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  width: 250px;
+  min-width: 200px;
+  padding: 0px 9px;
+  font-size: 15px;
+} 
+.deleteBtn {
+  background-color: red;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.editBtn{
+  background-color: rgb(95, 10, 160);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
